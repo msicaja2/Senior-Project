@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Save & Savor helps you plan affordable meals and compare grocery prices.">
+  <title>Save & Savor | Smart Grocery Planning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Save and Savor home">
+        <span class="brand-mark">S<span>&</span>S</span>
+        <span class="brand-name">save <b>&</b> savor<small>SMARTER GROCERY PLANNING</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#overview"><span class="nav-icon">⌂</span> Overview</a>
+        <a class="nav-link" href="#recipes"><span class="nav-icon">♧</span> Find recipes</a>
+        <a class="nav-link" href="#grocery-list"><span class="nav-icon">☷</span> Grocery list</a>
+        <a class="nav-link" href="#comparison"><span class="nav-icon">⇄</span> Price comparison</a>
+        <a class="nav-link" href="#recommendations"><span class="nav-icon">✳</span> Meal ideas</a>
+      </nav>
+      <div class="side-label preferences-label">YOUR ACCOUNT</div>
+      <nav class="side-nav">
+        <a class="nav-link" href="#preferences"><span class="nav-icon">⚙</span> Preferences</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="tip-card">
+          <span class="tip-icon">✦</span>
+          <strong>A little planning goes a long way.</strong>
+          <p>Compare prices before you shop and make every dollar count.</p>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar">SS</div>
+          <div><strong>Guest shopper</strong><small>Personalize your plan</small></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <b>Overview</b></div>
+        <div class="topbar-right">
+          <span class="status-dot"></span><span class="saved-label">Your plan is ready</span>
+          <button class="top-avatar" aria-label="Guest profile">SS</button>
+        </div>
+      </header>
+
+      <section class="welcome-row">
+        <div>
+          <p class="eyebrow">TUESDAY, YOUR KITCHEN STARTS HERE</p>
+          <h1>Good food. <em>Better prices.</em></h1>
+          <p class="welcome-copy">Plan meals, compare local grocery prices, and make your budget go further.</p>
+        </div>
+        <div class="week-pill"><span>✦</span> Your smarter shopping space</div>
+      </section>
+
+      <section class="quick-stats" aria-label="Shopping summary">
+        <article class="stat-card"><div class="stat-top"><span>WEEKLY BUDGET</span><span class="stat-icon green">＄</span></div><strong id="budgetStat">$75.00</strong><small>Set your spending limit below</small></article>
+        <article class="stat-card"><div class="stat-top"><span>GROCERY ITEMS</span><span class="stat-icon orange">☷</span></div><strong id="itemStat">5</strong><small>Items in your sample list</small></article>
+        <article class="stat-card"><div class="stat-top"><span>ESTIMATED TOTAL</span><span class="stat-icon blue">↗</span></div><strong id="totalStat">$18.47</strong><small>Based on sample store prices</small></article>
+        <article class="stat-card"><div class="stat-top"><span>ESTIMATED SAVINGS</span><span class="stat-icon purple">✧</span></div><strong id="savingsStat">$4.26</strong><small>Compared with higher-priced options</small></article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel recipe-panel" id="recipes">
+          <div class="panel-heading">
+            <div><p class="eyebrow">DISCOVER SOMETHING DELICIOUS</p><h2>What are we cooking?</h2><p class="muted">Search a meal or ingredient to get started.</p></div>
+            <span class="heading-illustration">♨</span>
+          </div>
+          <form id="recipeSearchForm" class="search-form">
+            <label class="sr-only" for="recipeSearch">Search recipes or ingredients</label>
+            <span class="search-symbol">⌕</span>
+            <input id="recipeSearch" type="search" placeholder="Try “chicken”, “pasta”, or “rice”">
+            <button class="primary-btn" type="submit">Search recipes <span>→</span></button>
+          </form>
+          <div class="filter-row">
+            <span class="filter-caption">POPULAR:</span>
+            <button class="chip" data-search="chicken">Chicken</button>
+            <button class="chip" data-search="pasta">Pasta</button>
+            <button class="chip" data-search="vegetarian">Vegetarian</button>
+            <button class="chip" data-search="quick">Quick meals</button>
+          </div>
+          <div id="recipeResults" class="recipe-results">
+            <div class="recipe-card">
+              <div class="food-art food-pasta">🍝</div><div class="recipe-info"><span class="tag">BUDGET FRIENDLY</span><h3>Simple tomato pasta</h3><p>20 min · Easy · 2 servings</p><div class="recipe-bottom"><strong>~$2.35 <small>/ serving</small></strong><button class="text-btn add-recipe" data-recipe="pasta">View ingredients →</button></div></div>
+            </div>
+            <div class="recipe-card">
+              <div class="food-art food-bowl">🥗</div><div class="recipe-info"><span class="tag tag-blue">FRESH & EASY</span><h3>Chicken rice bowls</h3><p>30 min · Easy · 2 servings</p><div class="recipe-bottom"><strong>~$3.10 <small>/ serving</small></strong><button class="text-btn add-recipe" data-recipe="chicken">View ingredients →</button></div></div>
+            </div>
+          </div>
+          <p class="demo-note">Recipe results shown here are illustrative demo data.</p>
+        </article>
+
+        <article class="panel budget-panel" id="preferences">
+          <div class="panel-heading compact"><div><p class="eyebrow">MAKE IT WORK FOR YOU</p><h2>Your meal preferences</h2></div><span class="small-spark">✳</span></div>
+          <div class="field-group"><label for="weeklyBudget">Weekly grocery budget</label><div class="input-with-prefix"><span>$</span><input id="weeklyBudget" type="number" min="1" max="1000" value="75"></div></div>
+          <div class="field-group"><label for="diet">Dietary preference</label><select id="diet"><option value="any">No preference</option><option value="vegetarian">Vegetarian</option><option value="vegan">Vegan</option><option value="gluten-free">Gluten-free</option><option value="dairy-free">Dairy-free</option></select></div>
+          <div class="field-group"><label for="kitchen">Available kitchen tools</label><select id="kitchen"><option>Basic kitchen</option><option>Microwave only</option><option>Stovetop</option><option>Oven and stovetop</option><option>Air fryer</option></select></div>
+          <div class="field-group"><label for="pantry">Ingredients you already have</label><input id="pantry" type="text" placeholder="e.g. rice, salt, olive oil"></div>
+          <button class="secondary-btn full-btn" id="savePreferences">Save preferences <span>✓</span></button>
+          <p class="inline-feedback" id="preferencesFeedback" aria-live="polite"></p>
+        </article>
+      </section>
+
+      <section class="content-grid lower-grid">
+        <article class="panel list-panel" id="grocery-list">
+          <div class="section-title-row"><div><p class="eyebrow">READY FOR THE STORE</p><h2>Your grocery list <span class="count-badge" id="listCount">5</span></h2></div><button class="subtle-btn" id="clearChecked">Clear checked</button></div>
+          <form class="add-item-form" id="addItemForm"><label class="sr-only" for="newItem">Add grocery item</label><input id="newItem" type="text" placeholder="Add an ingredient..."><button type="submit" aria-label="Add item">+</button></form>
+          <div class="grocery-items" id="groceryItems">
+            <label class="grocery-item"><input type="checkbox"><span class="custom-check"></span><span class="item-name">Pasta</span><span class="item-quantity">1 package</span><strong>$1.49</strong></label>
+            <label class="grocery-item"><input type="checkbox"><span class="custom-check"></span><span class="item-name">Tomato sauce</span><span class="item-quantity">1 jar</span><strong>$2.29</strong></label>
+            <label class="grocery-item"><input type="checkbox"><span class="custom-check"></span><span class="item-name">Chicken breast</span><span class="item-quantity">1 lb</span><strong>$5.99</strong></label>
+            <label class="grocery-item"><input type="checkbox"><span class="custom-check"></span><span class="item-name">Rice</span><span class="item-quantity">1 bag</span><strong>$3.49</strong></label>
+            <label class="grocery-item"><input type="checkbox"><span class="custom-check"></span><span class="item-name">Broccoli</span><span class="item-quantity">1 head</span><strong>$2.19</strong></label>
+          </div>
+          <div class="list-footer"><span><b id="checkedCount">0</b> items checked</span><span>Estimated list total <strong id="listTotal">$15.45</strong></span></div>
+        </article>
+
+        <article class="panel compare-panel" id="comparison">
+          <div class="section-title-row"><div><p class="eyebrow">SHOP SMARTER</p><h2>Compare store prices</h2></div><span class="compare-icon">⇄</span></div>
+          <p class="muted compare-intro">See how your sample grocery list compares across stores.</p>
+          <div class="location-field"><span>⌖</span><label class="sr-only" for="zipCode">ZIP code</label><input id="zipCode" inputmode="numeric" maxlength="10" placeholder="Enter ZIP code"><button id="updateLocation">Update</button></div>
+          <div class="store-table">
+            <div class="store-row store-head"><span>STORE</span><span>LIST TOTAL</span><span>STATUS</span></div>
+            <div class="store-row"><span class="store-name"><i class="store-logo market">M</i> Market Basket</span><strong>$18.47</strong><span class="best-label">BEST PRICE</span></div>
+            <div class="store-row"><span class="store-name"><i class="store-logo fresh">F</i> FreshMart</span><strong>$20.15</strong><span class="store-status">+$1.68</span></div>
+            <div class="store-row"><span class="store-name"><i class="store-logo value">V</i> Value Foods</span><strong>$22.73</strong><span class="store-status">+$4.26</span></div>
+          </div>
+          <div class="best-deal"><span>✦</span><div><strong>Lowest sample total: $18.47</strong><small>Market Basket has the lowest estimated total in this demo.</small></div></div>
+          <p class="demo-note">Store names and prices are sample data, not live offers.</p>
+        </article>
+      </section>
+
+      <section class="panel ideas-panel" id="recommendations">
+        <div class="section-title-row"><div><p class="eyebrow">GOOD FOOD, LESS GUESSWORK</p><h2>Meal ideas for your budget</h2><p class="muted">A few simple starting points based on the demo recipe collection.</p></div><button class="outline-btn" id="showAllIdeas">Explore meal ideas <span>→</span></button></div>
+        <div class="idea-grid" id="ideaGrid">
+          <article class="idea-card"><div class="idea-art art-one">🍳</div><div><span class="tag">15 MINUTES</span><h3>Egg fried rice</h3><p>Uses pantry staples and simple ingredients.</p><strong>~$1.85 <small>/ serving</small></strong></div></article>
+          <article class="idea-card"><div class="idea-art art-two">🌮</div><div><span class="tag tag-orange">FAMILY FAVORITE</span><h3>Bean & veggie tacos</h3><p>Flexible ingredients and easy to scale up.</p><strong>~$2.10 <small>/ serving</small></strong></div></article>
+          <article class="idea-card"><div class="idea-art art-three">🥣</div><div><span class="tag tag-blue">MEAL PREP</span><h3>Hearty lentil soup</h3><p>Affordable, filling, and great for leftovers.</p><strong>~$1.60 <small>/ serving</small></strong></div></article>
+        </div>
+      </section>
+      <footer class="footer"><span>Save & Savor <b>·</b> BiteForge Capstone Project</span><span>Plan thoughtfully. Shop confidently.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
